@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Carteira Virtual</string>
+    <string name="depositar">Depositar R$</string>
+    <string name="listar">Listar recursos</string>
+    <string name="converter_recursos">Converter recursos</string>
+    <string name="meus_recursos">Meus recursos</string>
+    <string name="valor_deposito">Valor em R$</string>
+    <string name="confirmar_deposito">Confirmar depósito</string>
+    <string name="moeda_origem">Moeda de origem</string>
+    <string name="moeda_destino">Moeda de destino</string>
+    <string name="valor_converter">Valor a converter</string>
+    <string name="converter">Converter</string>
+</resources>
